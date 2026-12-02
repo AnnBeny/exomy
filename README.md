@@ -87,4 +87,4 @@ navic pridany 2 nove sloupce do variant, kde je mapabilita pro k50 a k100
 1.10. - pridany sloupce VEP_MANE_HGVSc  VEP_MANE_HGVSp
 
 ----------------------------------------------------------
-
+2.11.  pridane procesty SOMATIKA, ale jsou zakomentovane, pro pripad potreby
