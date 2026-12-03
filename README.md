@@ -87,4 +87,21 @@ navic pridany 2 nove sloupce do variant, kde je mapabilita pro k50 a k100
 1.10. - pridany sloupce VEP_MANE_HGVSc  VEP_MANE_HGVSp
 
 ----------------------------------------------------------
-2.11.  pridane procesty SOMATIKA, ale jsou zakomentovane, pro pripad potreby
+2.12.  pridane procesty SOMATIKA, ale jsou zakomentovane, pro pripad potreby
+
+-----------------------------------------------------------
+3.12. zmena  qc parametru
+        "at_dropout_qc": float(metrics["AT_DROPOUT"]) <= 5,
+        "gc_dropout_qc": float(metrics["GC_DROPOUT"]) <= 5,
+ puvodne:
+       "at_dropout_qc": float(metrics["AT_DROPOUT"]) <= 0.50,
+        "gc_dropout_qc": float(metrics["GC_DROPOUT"]) <= 10,
+
+
+
+
+
+
+
+
+

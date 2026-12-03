@@ -25,8 +25,8 @@ def evaluate(metrics):
     return {
         "fold80_qc": float(metrics["FOLD_80_BASE_PENALTY"]) <= 2.0,
         "fold_enrichment_qc": float(metrics["FOLD_ENRICHMENT"]) >= 40,
-        "at_dropout_qc": float(metrics["AT_DROPOUT"]) <= 0.50,
-        "gc_dropout_qc": float(metrics["GC_DROPOUT"]) <= 10,
+        "at_dropout_qc": float(metrics["AT_DROPOUT"]) <= 5,
+        "gc_dropout_qc": float(metrics["GC_DROPOUT"]) <= 5,
         "duplicates_qc": float(metrics["PCT_EXC_DUPE"]) <= 0.10,
     }
 
