@@ -1,3 +1,6 @@
+#### UPDATE annovar, OMIM databazi vzdy na zacatku noveho roku.
+
+
 # exomy
 14.4. 2026 jsem pridala fastqc a multiqc report k workflow,
 zaroven, se bude ukladat jen vcf, normalizvane vcf+index a merged file.
@@ -97,8 +100,9 @@ navic pridany 2 nove sloupce do variant, kde je mapabilita pro k50 a k100
        "at_dropout_qc": float(metrics["AT_DROPOUT"]) <= 0.50,
         "gc_dropout_qc": float(metrics["GC_DROPOUT"]) <= 10,
 
-
-
+---------------------------------------------------------
+4.12.
+ nova verze clinvar: hg38_clinvar_20260829.txt misto clinvar_20250721
 
 
 
